@@ -1,1 +1,176 @@
-/* Your styles go here — you'll start filling this in during Lesson 2.2 (CSS week). */
+/* CHANGED: the stylesheet was only a placeholder comment. Added a complete base style
+   for the whole site: colour variables, navigation bar, cards, Q&A list, and the
+   HobbleHiker page styles (moved here from the page's inline <style> block). */
+
+/* ---------- Colours, fonts and sizes ---------- */
+/* CHANGED: these variables are used by hobblehiker/index.html but were never defined */
+:root {
+  --bg: #f5f7fa;
+  --card: #ffffff;
+  --text: #1e2533;
+  --muted: #5b6577;
+  --line: #d9dee7;
+  --accent: #2563eb;
+  --on-accent: #ffffff;
+  --radius: 12px;
+  --max-width: 860px;
+  --font: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --mono: ui-monospace, Consolas, "Courier New", monospace;
+}
+
+/* CHANGED: dark mode, switched on by the 🌙 toggle on the HobbleHiker page */
+body:has(#dark-mode-toggle:checked) {
+  --bg: #0f141d;
+  --card: #182030;
+  --text: #e6eaf2;
+  --muted: #9aa4b5;
+  --line: #2c3648;
+  --accent: #60a5fa;
+  --on-accent: #0b1220;
+}
+
+/* ---------- Base ---------- */
+*, *::before, *::after { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: var(--font);
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+}
+
+a { color: var(--accent); }
+a:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+
+h1 { font-size: 2.2rem; line-height: 1.2; margin: 0 0 16px; }
+h2 { font-size: 1.4rem; margin: 1.6em 0 0.5em; }
+.card h2:first-child { margin-top: 0; }
+
+.hint { color: var(--muted); font-style: italic; }
+
+/* ---------- Navigation bar ---------- */
+/* CHANGED: added. Shared by every page. */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 14px 24px;
+  background: var(--card);
+  border-bottom: 1px solid var(--line);
+}
+.brand { margin: 0; font-weight: 700; }
+.site-nav { display: flex; flex-wrap: wrap; gap: 6px; }
+.site-nav a {
+  padding: 6px 12px;
+  border-radius: 999px;
+  color: var(--text);
+  text-decoration: none;
+  font-weight: 500;
+}
+.site-nav a:hover { background: var(--bg); }
+.site-nav a[aria-current="page"] {
+  background: var(--accent);
+  color: var(--on-accent);
+}
+
+/* ---------- Page layout ---------- */
+.container {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 32px 24px 56px;
+}
+
+.intro { text-align: center; padding-top: 16px; }
+.avatar {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid var(--line);
+  margin-bottom: 12px;
+}
+
+/* ---------- Cards and Q&A ---------- */
+.card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 20px 24px;
+  margin: 0 0 20px;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04);
+}
+
+.qa dt { font-weight: 700; margin-top: 16px; }
+.qa dd { margin: 4px 0 0; }
+
+/* ---------- HobbleHiker page ---------- */
+/* Moved from the page's inline <style> block */
+main img { max-width: 100%; border-radius: 12px; border: none; }
+
+.game-embed {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1820 / 1024;
+  min-height: 300px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--card);
+}
+
+.button {
+  display: inline-block;
+  font-family: var(--mono);
+  font-weight: bold;
+  background: var(--accent);
+  color: var(--on-accent);
+  padding: 10px 18px;
+  border-radius: 8px;
+  text-decoration: none;
+  margin-right: 8px;
+}
+.button:hover { opacity: 0.9; }
+
+/* CHANGED: the dark-mode checkbox is hidden; its label becomes a floating button */
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+.dark-toggle {
+  position: fixed;
+  right: 16px;
+  bottom: 16px;
+  z-index: 20;
+  padding: 8px 14px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--card);
+  color: var(--text);
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+#dark-mode-toggle:focus-visible + .dark-toggle { outline: 3px solid var(--accent); }
+
+footer {
+  text-align: center;
+  color: var(--muted);
+  font-size: 0.9rem;
+  padding: 24px;
+  border-top: 1px solid var(--line);
+}
+
+/* ---------- Small screens ---------- */
+@media (max-width: 600px) {
+  h1 { font-size: 1.8rem; }
+  .site-header { padding: 12px 16px; }
+  .container { padding: 24px 16px 40px; }
+}

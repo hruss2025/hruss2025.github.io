@@ -2,83 +2,108 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>About Me — Your Name</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- CHANGED: title was the template placeholder "About Me — Your Name" -->
+  <title>About Me — Hudson R.</title>
+  <!-- CHANGED: added the stylesheet link (this page was not loading css/style.css) -->
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <h1>About Me</h1>
+  <!-- CHANGED: added site navigation bar so every page links to the others -->
+  <header class="site-header">
+    <p class="brand">Hudson R.</p>
+    <nav class="site-nav" aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="about.html" aria-current="page">About Me</a>
+      <a href="work.html">My Work</a>
+      <a href="hobblehiker/index.html">HobbleHiker</a>
+    </nav>
+  </header>
 
-  <h2>
-  </h2>
-  <p></p>
-  <h2>a few things im in to are foot ball rockclimbing and machanics</h2>
-  <ul>
-    <li>ever since I was a kid Ive liked football espeshuily O line and line baker</li>
-    <li>rock climbing is a relitivly new sport to me im pretty good and im alredy able to top a V7 bolder consistanly </li>
-    <li>im relly interested in cars espeshuily Euro inports and corvets like the c6ZL1/c7Zo6 </li>
-  </ul>
+  <main class="container">
+    <h1>About Me</h1>
 
-  <h2>20 Questions About Me</h2>
-  <p>
-   What should people call you?
-Hudson.<br>
+    <!-- CHANGED: removed the empty <h2></h2> and <p></p> left over from the template -->
 
-<li> </li>What is your birth month and astrological sign?
-May — Gemini.<br>
+    <!-- CHANGED: fixed spelling and capitalization of the original heading "a few things im in to are foot ball rockclimbing and machanics" -->
+    <h2>A few things I'm into are football, rock climbing, and mechanics</h2>
+    <!-- CHANGED: fixed spelling in the three bullets (espeshuily, line baker, relitivly, alredy, bolder, consistanly, relly, espeshuily, inports) and model names (c6ZL1/c7Zo6 -> C6 ZL1 / C7 Z06). Please confirm these match what you meant. -->
+    <ul>
+      <li>Ever since I was a kid, I've liked football, especially O-line and linebacker.</li>
+      <li>Rock climbing is a relatively new sport for me, but I'm pretty good. I can already top a V7 boulder consistently.</li>
+      <li>I'm really interested in cars, especially Euro imports and Corvettes like the C6 ZL1 and C7 Z06.</li>
+    </ul>
 
-What's your favourite subject (besides this one)?
-phe .<br>
+    <h2>20 Questions About Me</h2>
+    <!-- CHANGED: converted the loose <br>-separated text into a definition list (question = dt, answer = dd) so it is easier to read. Stray empty <li> removed. -->
+    <dl class="qa">
+      <dt>What should people call you?</dt>
+      <dd>Hudson.</dd>
 
-What's one hobby or activity you spend a lot of time on?
-Playing video games.<br>
+      <!-- REMOVED (personal info): birth month and astrological sign. Uncomment to restore.
+      <dt>What is your birth month and astrological sign?</dt>
+      <dd>May — Gemini.</dd>
+      -->
 
-What's your favourite video game, show, or movie right now?
-bluelock.<br>
+      <dt>What's your favourite subject (besides this one)?</dt>
+      <!-- CHANGED: "phe ." -> "PHE." -->
+      <dd>PHE.</dd>
 
-Do you play any sports or an instrument?
-I play sports and enjoy staying active.<br>
+      <dt>What's one hobby or activity you spend a lot of time on?</dt>
+      <dd>Playing video games.</dd>
 
-What's a skill you're actually proud of?
-I'm good at solving problems and figuring things out.<br>
+      <dt>What's your favourite video game, show, or movie right now?</dt>
+      <dd>Blue Lock.</dd>
+      <!-- CHANGED: "bluelock." -> "Blue Lock." (the anime/manga title) -->
 
-What's your favourite food?
-Pizza.<br>
+      <dt>Do you play any sports or an instrument?</dt>
+      <dd>I play sports and enjoy staying active.</dd>
 
-If you could have any superpower, what would it be?
-Teleportation, so I could travel anywhere instantly.<br>
+      <dt>What's a skill you're actually proud of?</dt>
+      <dd>I'm good at solving problems and figuring things out.</dd>
 
-What's the weirdest food combination you genuinely enjoy?
-Fries dipped in a milkshake.<br>
+      <dt>What's your favourite food?</dt>
+      <dd>Pizza.</dd>
 
-Cats, dogs, or something else?
-Dogs.<br>
+      <dt>If you could have any superpower, what would it be?</dt>
+      <dd>Teleportation, so I could travel anywhere instantly.</dd>
 
-What's a goal you have for this course?
-I want to learn new skills and make something I'm proud of.<br>
+      <dt>What's the weirdest food combination you genuinely enjoy?</dt>
+      <dd>Fries dipped in a milkshake.</dd>
 
-What's something you're good at that has nothing to do with school?
-my coch sead im good at defensive planing.<br>
+      <dt>Cats, dogs, or something else?</dt>
+      <dd>Dogs.</dd>
 
-If you could visit anywhere in the world, where would you go?
-K2/monico .<br>
+      <dt>What's a goal you have for this course?</dt>
+      <dd>I want to learn new skills and make something I'm proud of.</dd>
 
-What's your favourite season, and why?
-Summer, because I can spend more time outside and hang out with friends.<br>
+      <dt>What's something you're good at that has nothing to do with school?</dt>
+      <!-- CHANGED: "my coch sead im good at defensive planing." -> "My coach said I'm good at defensive planning." -->
+      <dd>My coach said I'm good at defensive planning.</dd>
 
-What's a fun fact most people don't know about you?
-I can get really interested in something once Im good at it about it.<br>
+      <dt>If you could visit anywhere in the world, where would you go?</dt>
+      <!-- CHECK: original answer was "K2/monico". Kept as written; confirm the spelling of the second place. -->
+      <dd>K2 / Monico.</dd>
 
-Morning person or night owl?
-Night owl.<br>
+      <dt>What's your favourite season, and why?</dt>
+      <dd>Summer, because I can spend more time outside and hang out with friends.</dd>
 
-What's your favourite way to spend a weekend?
-Playing football.<br>
+      <dt>What's a fun fact most people don't know about you?</dt>
+      <!-- CHANGED: "Im good at it about it." -> "I'm good at it." (removed the doubled "about it") -->
+      <dd>I can get really interested in something once I'm good at it.</dd>
 
-What's a game or show you'd recommend to literally anyone?
-Minecraft, because there are so many different things you can do.<br>
+      <dt>Morning person or night owl?</dt>
+      <dd>Night owl.</dd>
 
-What do you want to build or make by the end of this course?
-I want to build something creative that shows what I've learned.<br> </p>
+      <dt>What's your favourite way to spend a weekend?</dt>
+      <dd>Playing football.</dd>
 
-  </p>
+      <dt>What's a game or show you'd recommend to literally anyone?</dt>
+      <dd>Minecraft, because there are so many different things you can do.</dd>
+
+      <dt>What do you want to build or make by the end of this course?</dt>
+      <dd>I want to build something creative that shows what I've learned.</dd>
+    </dl>
+  </main>
 </body>
 </html>

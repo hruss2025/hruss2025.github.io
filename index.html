@@ -2,12 +2,32 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>Your Name — Studio Profile</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- CHANGED: title was the template placeholder "Your Name — Studio Profile" -->
+  <title>Hudson R. — Studio Profile</title>
+  <!-- CHANGED: added the stylesheet link (this page was not loading css/style.css) -->
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <h1>Hudson Russell</h1>
-  <img src="images/avatar.png" alt="Describe your avatar here">
-  <p></p>
-  <p>Im Hudson and I like football,cars,boxing,and rock climbing </p>
+  <!-- CHANGED: added site navigation bar so every page links to the others -->
+  <header class="site-header">
+    <p class="brand">Hudson R.</p>
+    <nav class="site-nav" aria-label="Main">
+      <a href="index.html" aria-current="page">Home</a>
+      <a href="about.html">About Me</a>
+      <a href="work.html">My Work</a>
+      <a href="hobblehiker/index.html">HobbleHiker</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="intro">
+      <!-- CHANGED: alt text was the template placeholder "Describe your avatar here" -->
+      <img class="avatar" src="images/avatar.png" alt="Hudson's avatar">
+      <h1>Hudson R.</h1>
+      <!-- CHANGED: fixed "Im" to "I'm", added a space after the comma, removed the empty <p></p> -->
+      <p>I'm Hudson, and I like football, cars, boxing, and rock climbing.</p>
+    </section>
+  </main>
 </body>
 </html>
